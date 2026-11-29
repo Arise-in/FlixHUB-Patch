@@ -2,6 +2,15 @@
 
 All releases for **FlixHUB TV** and **FlixHUB Mobile**.
 
+### [`v1.4.2`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.4.2) — FlixHUB TV v1.4.2 Stable (2026-11-29) • [Download `app-release.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.4.2/app-release.apk)
+
+- Stable Android TV & Google TV release v1.4.2 (Build 10)
+- Fixed D-Pad focus loss crash on login action buttons and added persistent encrypted TV session cache
+- Live progressive frosted blur on Android 11+ TVs & borderless frosted glass pairing modal
+- Updated QR pairing to activate.flixhub.us/activate with 4.5-minute aligned TTL
+
+---
+
 ### [`v1.4.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.4.0) — FlixHUB TV v1.4.0 Stable (2026-11-28) • [Download `app-release.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.4.0/app-release.apk)
 
 ## FlixHUB TV `v1.4.0` Stable
