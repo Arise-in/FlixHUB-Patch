@@ -2,6 +2,32 @@
 
 All releases for **FlixHUB TV** and **FlixHUB Mobile**.
 
+### [`v1.5.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/untagged-9faea678c26b322e5d9e) — FlixHUB TV v1.5.0 Stable ()
+
+## FlixHUB TV v1.5.0 is here!
+
+The latest stable build for Android TV and Google TV is ready to install.
+
+- Version 1.5.0 (Build 11)
+- APK: [FlixHUB-TV-v1.5.0.apk](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.5.0/FlixHUB-TV-v1.5.0.apk)
+- SHA-256: `d18470f100787081081ef9d8e4347b1b4cbd7374f72a45bd4c406d86c7c61617`
+
+Includes the signed manifest and signature for verified in-app OTA updates.
+
+---
+
+### [`mobile-v1.1.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.1.1) — FlixHUB Mobile v1.1.1 Stable (2026-11-30) • [Download `flixhub-mobile-release.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.1.1/flixhub-mobile-release.apk)
+
+## FlixHUB Mobile v1.1.1 is here!
+
+The latest stable build for Android phones and tablets is now available.
+
+- Version 1.1.1 (Build 6)
+- APK: [FlixHUB-Mobile-v1.1.1.apk](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.1.1/FlixHUB-Mobile-v1.1.1.apk)
+- SHA-256: `72bf746ed2a0de668a2d65cf46bf245f903efeb494cb5e982b7490f5acfe29ac`
+
+---
+
 ### [`v1.4.2`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.4.2) — FlixHUB TV v1.4.2 Stable (2026-11-29) • [Download `app-release.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.4.2/app-release.apk)
 
 - Stable Android TV & Google TV release v1.4.2 (Build 10)
@@ -29,17 +55,10 @@ Latest stable release of **FlixHUB TV** for Android TV & Google TV (`versionCode
 
 ### [`mobile-v1.0.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.0.0) — FlixHUB Mobile v1.0.0 Stable (2026-11-28) • [Download `flixhub-mobile-release.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.0.0/flixhub-mobile-release.apk)
 
-## FlixHUB Mobile `v1.0.0` Stable
-
-Initial stable release of **FlixHUB Mobile** for Android phones & tablets (`versionCode 5`).
-
-### Highlights
-- **Liquid-Glass UI:** Floating frosted-glass bottom pill bar, glowing search orb, sticky detail header blur, and ambient blurred backdrops (Haze `Performance` mode + pre-blurred StackBlur).
-- **1GB+ RAM & Scroll Fluidity:** Eliminates Chromium `WebView` trailer inflation during browsing, isolates image state inside `MobileCardImage`, stops unmounted skeleton clocks, uses `ModifierNodeElement` touch bounce, and ships an ART `baseline.prof` AOT profile.
-- **Full Companion Experience:** Home, Movies, Series, Anime, Search, Library (Watchlist / Downloads / History), Profile switching, and Landscape Media3 ExoPlayer.
-
-### Checksum (`flixhub-mobile-release.apk`)
-- **SHA-256:** `4046e58e81e82b651226593ab833c23c935e53cb23e4931225306131dea581e6`
+- Updated Android Mobile release v1.0.0 (Build 5)
+- Enhanced monochrome kinetic typography login UI with borderless frosted glass modal, sliding Google/Email switcher & floating action dock
+- Updated TV activation URL to activate.flixhub.us/activate with fallback support & Guest mode
+- Shared BreathingSkeletonClock & optimized Coil image pipeline
 
 ---
 
