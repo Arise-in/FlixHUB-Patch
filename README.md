@@ -22,7 +22,7 @@
 <!-- RELEASE_START -->
 - **Latest TV Release:** [`v1.5.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.5.0) • [Download `FlixHUB-TV-v1.5.0.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.5.0/FlixHUB-TV-v1.5.0.apk)
 - **Latest Mobile Release:** [`mobile-v1.1.2`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.1.2) • [Download `FlixHUB-Mobile-v1.1.2.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.1.2/FlixHUB-Mobile-v1.1.2.apk)
-- **Total Downloads:** **204**
+- **Total Downloads:** **209**
 <!-- RELEASE_END -->
 
 | Edition | Tag | Version (Build) | Target Devices | APK Size | SHA-256 |
