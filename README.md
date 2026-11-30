@@ -20,7 +20,7 @@
 ## Download & Install
 
 <!-- RELEASE_START -->
-- **Latest TV Release:** [`v1.5.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.5.0) • [Download `app-release.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.5.0/app-release.apk)
+- **Latest TV Release:** [`v1.5.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.5.0) • [Download `FlixHUB-TV-v1.5.0.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.5.0/FlixHUB-TV-v1.5.0.apk)
 - **Latest Mobile Release:** [`mobile-v1.1.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.1.1) • [Download `FlixHUB-Mobile-v1.1.1.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.1.1/FlixHUB-Mobile-v1.1.1.apk)
 - **Total Downloads:** **196**
 <!-- RELEASE_END -->
@@ -104,7 +104,7 @@
 ## Changelogs
 
 <!-- CHANGELOG_START -->
-### [`v1.5.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.5.0) — FlixHUB TV v1.5.0 Stable (2026-11-30) • [Download `app-release.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.5.0/app-release.apk)
+### [`v1.5.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.5.0) — FlixHUB TV v1.5.0 Stable (2026-11-30) • [Download `FlixHUB-TV-v1.5.0.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.5.0/FlixHUB-TV-v1.5.0.apk)
 
 ## FlixHUB TV v1.5.0 is here!
 
