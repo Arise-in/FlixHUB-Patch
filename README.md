@@ -21,8 +21,8 @@
 
 <!-- RELEASE_START -->
 - **Latest TV Release:** [`v1.5.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.5.0) • [Download `FlixHUB-TV-v1.5.0.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.5.0/FlixHUB-TV-v1.5.0.apk)
-- **Latest Mobile Release:** [`mobile-v1.1.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.1.1) • [Download `FlixHUB-Mobile-v1.1.1.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.1.1/FlixHUB-Mobile-v1.1.1.apk)
-- **Total Downloads:** **196**
+- **Latest Mobile Release:** [`mobile-v1.1.2`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.1.2) • [Download `FlixHUB-Mobile-v1.1.2.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.1.2/FlixHUB-Mobile-v1.1.2.apk)
+- **Total Downloads:** **204**
 <!-- RELEASE_END -->
 
 | Edition | Tag | Version (Build) | Target Devices | APK Size | SHA-256 |
@@ -115,6 +115,20 @@ The latest stable build for Android TV and Google TV is ready to install.
 - SHA-256: `d18470f100787081081ef9d8e4347b1b4cbd7374f72a45bd4c406d86c7c61617`
 
 Includes the signed manifest and signature for verified in-app OTA updates.
+
+### [`mobile-v1.1.2`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.1.2) — FlixHUB Mobile v1.1.2 Stable (2026-11-30) • [Download `FlixHUB-Mobile-v1.1.2.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.1.2/FlixHUB-Mobile-v1.1.2.apk)
+
+## FlixHUB Mobile v1.1.2 is here!
+
+This update brings mobile-only, signed in-app OTA updates to FlixHUB Mobile.
+
+- Version 1.1.2 (Build 7)
+- Open **Settings → App Updates** to check for mobile releases
+- Downloads and signed manifests are verified before installation
+- APK: [FlixHUB-Mobile-v1.1.2.apk](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.1.2/FlixHUB-Mobile-v1.1.2.apk)
+- SHA-256: `172850bbd02a41af3de2f57a7d5690f04eacd9515f593a5e9ce2352af7b1fc78`
+
+**First install:** versions before 1.1.2 do not include an active mobile OTA screen. Install this APK once manually; future mobile updates can then be checked in Settings.
 
 ### [`mobile-v1.1.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.1.1) — FlixHUB Mobile v1.1.1 Stable (2026-11-30) • [Download `FlixHUB-Mobile-v1.1.1.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.1.1/FlixHUB-Mobile-v1.1.1.apk)
 
