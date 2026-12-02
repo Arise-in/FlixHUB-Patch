@@ -2,6 +2,15 @@
 
 All releases for **FlixHUB TV** and **FlixHUB Mobile**.
 
+### [`v1.5.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.5.1) — FlixHUB TV v1.5.1 Stable (2026-12-02) • [Download `app-release.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.5.1/app-release.apk)
+
+- Stable Android TV & Google TV release v1.5.1 (Build 12)
+- Fixed Search screen D-Pad focus routing, eliminated 34 nested glass-on-glass blur passes in TvKeyboard, and unified Browse Categories into a single scrollable list
+- Fixed Home screen horizontal scrolling vertical shake by locking card metadata heights and adding a vertical BringIntoView deadzone
+- All 50 unit tests & R8 Release build verified
+
+---
+
 ### [`v1.5.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.5.0) — FlixHUB TV v1.5.0 Stable (2026-11-30) • [Download `FlixHUB-TV-v1.5.0.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.5.0/FlixHUB-TV-v1.5.0.apk)
 
 ## FlixHUB TV v1.5.0 is here!
