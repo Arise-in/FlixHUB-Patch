@@ -22,7 +22,7 @@
 
 <!-- RELEASE_START -->
 - **Latest TV Release:** [`v1.6.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.6.0) • [Download `app-release.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.6.0/app-release.apk)
-- **Latest Mobile Release:** [`mobile-v1.3.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/untagged-82a58dbdee1e8589b3e3) • [Download `FlixHUB-Mobile-v1.3.0.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/untagged-82a58dbdee1e8589b3e3/FlixHUB-Mobile-v1.3.0.apk)
+- **Latest Mobile Release:** [`mobile-v1.3.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.3.0) • [Download `FlixHUB-Mobile-v1.3.0.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.3.0/FlixHUB-Mobile-v1.3.0.apk)
 - **Total Downloads:** **572**
 <!-- RELEASE_END -->
 
@@ -108,16 +108,6 @@
 ## Changelogs
 
 <!-- CHANGELOG_START -->
-### [`mobile-v1.3.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/untagged-82a58dbdee1e8589b3e3) — FlixHUB Mobile v1.3.0 Stable () • [Download `FlixHUB-Mobile-v1.3.0.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/untagged-82a58dbdee1e8589b3e3/FlixHUB-Mobile-v1.3.0.apk)
-
-## FlixHUB Mobile v1.3.0 Stable (Build 8)
-
-- Pure `FLIX HUB` splash animation with content-ready gating until Home/Login is ready
-- Random Movie, Series & Anime trailer backdrop on Mobile Login with clean Apple TV-style Terms sheet
-- 60/120fps Mobile Detail scrolling by removing per-row Haze blur passes and `LazyColumn` re-capture
-- Pinned manual Live TV channel search bar, mandatory Haze glass pills, and TMDB-mapped Anime enrichment
-- SHA-256 (`FlixHUB-Mobile-v1.3.0.apk`): `090dae777b406b9ba9f879bce5189c2735d1deb02b9a4e6f6f3848f5a419a43a`
-
 ### [`v1.6.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.6.0) — FlixHUB TV v1.6.0 Stable (2026-12-04) • [Download `app-release.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.6.0/app-release.apk)
 
 ## FlixHUB TV v1.6.0 Stable (Build 13)
@@ -128,6 +118,16 @@
 - TMDB-mapped Anime metadata & `#1`/`#2` Trending Anime rank badges with Hindi/multi-audio server support
 - Mandatory frosted Haze glass pills across TV surfaces
 - SHA-256 (`app-release.apk`): `dcf2746256bb40c30a29ec35b3b5a4c50426106a96066bc671809bbbe0fdc8e8`
+
+### [`mobile-v1.3.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.3.0) — FlixHUB Mobile v1.3.0 Stable (2026-12-04) • [Download `FlixHUB-Mobile-v1.3.0.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.3.0/FlixHUB-Mobile-v1.3.0.apk)
+
+## FlixHUB Mobile v1.3.0 Stable (Build 8)
+
+- Pure `FLIX HUB` splash animation with content-ready gating until Home/Login is ready
+- Random Movie, Series & Anime trailer backdrop on Mobile Login with clean Apple TV-style Terms sheet
+- 60/120fps Mobile Detail scrolling by removing per-row Haze blur passes and `LazyColumn` re-capture
+- Pinned manual Live TV channel search bar, mandatory Haze glass pills, and TMDB-mapped Anime enrichment
+- SHA-256 (`FlixHUB-Mobile-v1.3.0.apk`): `090dae777b406b9ba9f879bce5189c2735d1deb02b9a4e6f6f3848f5a419a43a`
 
 ### [`v1.5.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.5.1) — FlixHUB TV v1.5.1 Stable (2026-12-02) • [Download `app-release.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.5.1/app-release.apk)
 
