@@ -1,20 +1,21 @@
 {
-  "repo": "Arise-in/FlixHUB-Patch",
-  "versionCode": 8,
-  "versionName": "1.4.0",
-  "patchTag": "v1.4.0",
-  "title": "FlixHUB TV v1.4.0 Stable",
-  "releaseNotes": [
-    "Stable Android TV & Google TV release v1.4.0 (Build 8)",
-    "tvOS-inspired frosted glass navigation drawer, Hero Billboard, and 60fps D-Pad pivot scrolling with wall locks",
-    "Encrypted native security vault (libflixcore.so + AES-256-GCM core.pak) & Ed25519-signed OTA updater",
-    "Offline 4K Library with external USB storage support, Pause/Resume downloads, and Media3 ExoPlayer HUD"
-  ],
-  "downloadUrl": "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.4.0/app-release.apk",
-  "apkUrl": "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.4.0/app-release.apk",
-  "apkSha256": "5eadeff75e767fd08902a4633097cf507207ab5e97331036e3f49cd709a64a0f",
-  "sha256": "5eadeff75e767fd08902a4633097cf507207ab5e97331036e3f49cd709a64a0f",
-  "isMandatory": false,
-  "minSupportedVersionCode": 1,
-  "publishedAt": "2026-11-28T14:50:00Z"
+    "repo":  "Arise-in/FlixHUB-Patch",
+    "versionCode":  13,
+    "versionName":  "1.6.0",
+    "patchTag":  "v1.6.0",
+    "title":  "FlixHUB TV v1.6.0 Stable",
+    "releaseNotes":  [
+                         "Pure FLIX HUB splash animation with content-ready gating (never dismisses onto blank screens)",
+                         "Reordered TV sidebar (Search, Home, Live TV, Movies, Anime, Series, Library, Settings) with 29 tvOS SVG icons",
+                         "Live TV D-Pad HUD navigation, channel-number entry while playing, startup section persistence, and redesigned preview card",
+                         "TMDB-mapped Anime metadata \u0026 #1/#2 Trending Anime rank badges with Hindi/multi-audio server support",
+                         "Mandatory frosted Haze glass pills across TV surfaces"
+                     ],
+    "downloadUrl":  "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.6.0/app-release.apk",
+    "apkUrl":  "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.6.0/app-release.apk",
+    "apkSha256":  "dcf2746256bb40c30a29ec35b3b5a4c50426106a96066bc671809bbbe0fdc8e8",
+    "sha256":  "dcf2746256bb40c30a29ec35b3b5a4c50426106a96066bc671809bbbe0fdc8e8",
+    "isMandatory":  false,
+    "minSupportedVersionCode":  1,
+    "publishedAt":  "2026-12-04T15:52:49Z"
 }

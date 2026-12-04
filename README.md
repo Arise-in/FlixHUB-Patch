@@ -6,8 +6,8 @@
 
 **Cinema-grade streaming for Android TV, Google TV, and Android Mobile.**
 
-[![TV Release](https://img.shields.io/badge/FlixHUB%20TV-v1.5.0%20Stable-0A84FF?style=for-the-badge)](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.5.0)
-[![Mobile Release](https://img.shields.io/badge/FlixHUB%20Mobile-v1.1.2%20Stable-30D158?style=for-the-badge)](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.1.2)
+[![TV Release](https://img.shields.io/badge/FlixHUB%20TV-v1.6.0%20Stable-0A84FF?style=for-the-badge)](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.6.0)
+[![Mobile Release](https://img.shields.io/badge/FlixHUB%20Mobile-v1.3.0%20Stable-30D158?style=for-the-badge)](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.3.0)
 [![Platforms](https://img.shields.io/badge/Platforms-Android%20TV%20%7C%20Google%20TV%20%7C%20Mobile-5E5CE6?style=for-the-badge)](https://github.com/Arise-in/FlixHUB-Patch/releases)
 [![Downloads](https://img.shields.io/github/downloads/Arise-in/FlixHUB-Patch/total?style=for-the-badge&color=FF9F0A)](https://github.com/Arise-in/FlixHUB-Patch/releases)
 ![Badge](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FArise-in%2FFlixHUB-Patch&label=VIEWS&icon=github&color=%23cfe2ff&message=&style=social&tz=UTC)
@@ -21,15 +21,15 @@
 ## Download & Install
 
 <!-- RELEASE_START -->
-- **Latest TV Release:** [`v1.5.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.5.1) • [Download `app-release.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.5.1/app-release.apk)
-- **Latest Mobile Release:** [`mobile-v1.1.2`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.1.2) • [Download `FlixHUB-Mobile-v1.1.2.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.1.2/FlixHUB-Mobile-v1.1.2.apk)
+- **Latest TV Release:** [`v1.6.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.6.0) • [Download `app-release.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.6.0/app-release.apk)
+- **Latest Mobile Release:** [`mobile-v1.3.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.3.0) • [Download `FlixHUB-Mobile-v1.3.0.apk`](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.3.0/FlixHUB-Mobile-v1.3.0.apk)
 - **Total Downloads:** **367**
 <!-- RELEASE_END -->
 
 | Edition | Tag | Version (Build) | Target Devices | APK Size | SHA-256 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **FlixHUB TV** | [`v1.5.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.5.0) | `1.5.0` (`versionCode 11`) | Android TV / Google TV (`minSdk 24`, `targetSdk 34`) | `12.30 MB` | `d18470f100787081081ef9d8e4347b1b4cbd7374f72a45bd4c406d86c7c61617` |
-| **FlixHUB Mobile** | [`mobile-v1.1.2`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.1.2) | `1.1.2` (`versionCode 7`) | Android Phones & Tablets (`minSdk 24`, `targetSdk 34`, 1GB+ RAM tuned) | `12.06 MB` | `172850bbd02a41af3de2f57a7d5690f04eacd9515f593a5e9ce2352af7b1fc78` |
+| **FlixHUB TV** | [`v1.6.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.6.0) | `1.6.0` (`versionCode 13`) | Android TV / Google TV (`minSdk 24`, `targetSdk 34`) | `12.50 MB` | `dcf2746256bb40c30a29ec35b3b5a4c50426106a96066bc671809bbbe0fdc8e8` |
+| **FlixHUB Mobile** | [`mobile-v1.3.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.3.0) | `1.3.0` (`versionCode 8`) | Android Phones & Tablets (`minSdk 24`, `targetSdk 34`, 1GB+ RAM tuned) | `12.25 MB` | `090dae777b406b9ba9f879bce5189c2735d1deb02b9a4e6f6f3848f5a419a43a` |
 
 1. Download the matching APK (**`app-release.apk`** for Android TV / Google TV, or **`flixhub-mobile-release.apk`** for Android Phones).
 2. Install on your device (`Settings → Security → Install Unknown Apps`).
@@ -74,7 +74,7 @@
 
 ## Platform Comparison & Specs
 
-| Capability / Architecture | FlixHUB TV (`v1.5.0` Stable) | FlixHUB Mobile (`v1.1.2` Stable) |
+| Capability / Architecture | FlixHUB TV (`v1.6.0` Stable) | FlixHUB Mobile (`v1.3.0` Stable) |
 | :--- | :--- | :--- |
 | **UI Stack** | Kotlin + Jetpack Compose for TV (`androidx.tv`) | Kotlin + Jetpack Compose (`material3`) |
 | **Navigation & Input** | 60fps D-Pad pivot scrolling (`BringIntoViewSpec`), wall locks, spring focus scaling (`AppleTvFocusable`), auto-hiding translucent sidebar + Top/Channel hubs | Floating frosted-glass bottom pill bar (`AppleFloatingGlassBottomBar`) with slide-to-switch haptic physics, top glass header, and zero-allocation `ModifierNodeElement` touch bounce |
@@ -88,16 +88,18 @@
 
 ## Key Features Across Both Editions
 
-### FlixHUB TV (`v1.5.0` Stable)
-- **tvOS-Inspired Cinema Interface:** Pure OLED black (`#000000`) canvas with Haze translucent side drawer, Hero Billboard auto-carousel, Top 10 ranking rows, Watchlist, FlixHUB+, Movies, TV Shows, Anime, Sports, and Provider Hubs.
-- **Butter-Smooth 60fps D-Pad Navigation:** Custom focus restoration, horizontal pivot glide, wall locks (`tvWallLock`), and debounced UI navigation audio.
+### FlixHUB TV (`v1.6.0` Stable)
+- **Pure `FLIX HUB` Content-Ready Splash:** Spring-animated aperture & `FH` → `FLIX HUB` morph with 12-stick spinner that holds until Home/Hero content is ready (zero blank screens).
+- **tvOS-Inspired Cinema Interface:** Pure OLED black (`#000000`) canvas with Haze translucent side drawer (`Search`, `Home`, `Live TV`, `Movies`, `Anime`, `Series`, `Library`, `Settings`), 29 tvOS SVG icons, Hero Billboard auto-carousel, `#1`/`#2` Trending Anime rank badges, and TMDB-mapped Anime metadata.
+- **Redesigned Live TV & 60fps D-Pad Navigation:** Solid channel number + SVG logo preview card, D-Pad HUD control, live channel-number tuning, startup section persistence, pivot glide, and `tvWallLock`.
 - **External USB & Offline Downloads:** Self-contained offline media storage with 4K multi-audio downloads, pause/resume/cancel controls, and frosted glass Episode/Info dialogs.
 - **Signed In-App OTA Updates:** Cryptographically verified via Ed25519 (`manifest.json.sig`) and APK SHA-256 validation before installation.
 
-### FlixHUB Mobile (`v1.1.2` Stable)
-- **Floating Liquid-Glass Navigation:** Draggable bottom frosted-glass pill bar (`Home`, `Movies`, `Series`, `Anime`, `Library`, plus glowing `Search` orb) and sticky blurred top headers.
-- **Engineered for Smooth Scrolling on 1GB+ RAM:** Eliminates Chromium `WebView` inflation during browsing, offloads ambient blur to pre-blurred `StackBlur` bitmaps, isolates Coil state inside leaf composables, and stops skeleton frame clocks when unmounted.
-- **Full Detail & Companion Player:** Parallax hero + trailer autoplay preview, TMDB logos and `4K` / `Dolby Vision` / `Dolby Atmos` / `SDH` badges, Cast & Crew carousels, More Like This recommendations, and full-screen landscape Media3 playback.
+### FlixHUB Mobile (`v1.3.0` Stable)
+- **Pure `FLIX HUB` Content-Ready Splash & Random Login Trailer:** Seamless spring-animated splash gating until Home/Login is ready, plus random Movie/Series/Anime trailer playback behind the clean Apple TV-style frosted login card.
+- **Floating Liquid-Glass Navigation:** Draggable bottom frosted-glass pill bar (`Home`, `Movies`, `Series`, `Anime`, `Library`, plus glowing `Search` orb), mandatory Haze glass pills, and sticky blurred top headers.
+- **Smooth 60/120fps Scrolling:** Eliminates per-row Haze blur passes in Detail screens, offloads ambient blur to pre-blurred `StackBlur` bitmaps, isolates Coil state inside leaf composables, and stops skeleton frame clocks when unmounted.
+- **Full Detail, Live TV Search & Companion Player:** Parallax hero + trailer autoplay preview, TMDB logos and `4K` / `Dolby Vision` / `Dolby Atmos` / `SDH` badges, pinned manual Live TV channel search bar, Cast & Crew carousels, and full-screen landscape Media3 playback.
 - **Unified Account & Profiles:** Seamless Firebase account sign-in, profile switching, Watchlist / History sync, Auto-Play Next Episode, and Auto-Skip Intros toggles.
 - **Signed Mobile OTA Updates:** Check for mobile-only releases in Settings, verify the Ed25519-signed manifest and APK checksum, then install securely.
 
