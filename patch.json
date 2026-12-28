@@ -1,21 +1,21 @@
 {
     "repo":  "Arise-in/FlixHUB-Patch",
-    "versionCode":  13,
-    "versionName":  "1.6.0",
-    "patchTag":  "v1.6.0",
-    "title":  "FlixHUB TV v1.6.0 Stable",
+    "versionCode":  14,
+    "versionName":  "1.7.0",
+    "patchTag":  "v1.7.0",
+    "title":  "FlixHUB TV v1.7.0 Stable",
     "releaseNotes":  [
-                         "Pure FLIX HUB splash animation with content-ready gating (never dismisses onto blank screens)",
-                         "Reordered TV sidebar (Search, Home, Live TV, Movies, Anime, Series, Library, Settings) with 29 tvOS SVG icons",
-                         "Live TV D-Pad HUD navigation, channel-number entry while playing, startup section persistence, and redesigned preview card",
-                         "TMDB-mapped Anime metadata \u0026 #1/#2 Trending Anime rank badges with Hindi/multi-audio server support",
-                         "Mandatory frosted Haze glass pills across TV surfaces"
+                         "Engine v6.0 with persistent server health, Media3 chunk preloading, HTTP/3 transport \u0026 silent token refresh",
+                         "All 3 Dolby-adaptive audio presets now in Settings -\u003e Audio (Full Dynamic Range, Reduce Loud Sounds, Reduce Noise)",
+                         "Hindi-first audio default (Hindi -\u003e Original -\u003e English) with live Dolby Atmos / Digital+ badges",
+                         "24+ Home sections, 20 Movies \u0026 20 Series shelves, plus Branded Franchise Timelines",
+                         "16 KB ELF page-size alignment, hardened WebViews \u0026 non-exported update receiver"
                      ],
-    "downloadUrl":  "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.6.0/app-release.apk",
-    "apkUrl":  "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.6.0/app-release.apk",
-    "apkSha256":  "dcf2746256bb40c30a29ec35b3b5a4c50426106a96066bc671809bbbe0fdc8e8",
-    "sha256":  "dcf2746256bb40c30a29ec35b3b5a4c50426106a96066bc671809bbbe0fdc8e8",
+    "downloadUrl":  "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.0/app-release.apk",
+    "apkUrl":  "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.0/app-release.apk",
+    "apkSha256":  "591e06a3e151ff4515df208b194e9bccd6f268707099da9af5f99608e03eddbd",
+    "sha256":  "591e06a3e151ff4515df208b194e9bccd6f268707099da9af5f99608e03eddbd",
     "isMandatory":  false,
     "minSupportedVersionCode":  1,
-    "publishedAt":  "2026-12-04T15:52:49Z"
+    "publishedAt":  "2026-12-28T07:39:45Z"
 }
