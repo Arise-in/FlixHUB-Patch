@@ -62,26 +62,26 @@
     <td align="center" width="50%">
       <h3>FlixHUB TV &nbsp;<code>v1.7.0</code></h3>
       <p>Android TV &bull; Google TV &bull; Fire TV</p>
-      <a href="https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.0/app-release.apk">
+      <a href="https://github.com/Arise-in/FlixHUB-Patch/releases/tag/untagged-a13c068894986378daf2">
         <img src="https://img.shields.io/badge/DOWNLOAD%20TV%20APK-v1.7.0-0A84FF?style=for-the-badge&logo=androidtv&logoColor=white" alt="Download TV APK" />
       </a>
-      <br /><br />
-      <a href="https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.7.0">Release Notes</a> &bull; <a href="docs/INSTALL.md#2-android-tv--google-tv-flixhub-tv-v170">TV Install Guide</a>
+      <br/><br/>
+      <a href="https://github.com/Arise-in/FlixHUB-Patch/releases/tag/untagged-a13c068894986378daf2">Release Notes</a> &bull; <a href="docs/INSTALL.md#2-android-tv--google-tv-flixhub-tv-v170">TV Install Guide</a>
     </td>
     <td align="center" width="50%">
       <h3>FlixHUB Mobile &nbsp;<code>v1.4.0</code></h3>
-      <p>Android Phones &bull; Tablets</p>
+      <p>Android Phones &bull; Tablets &bull; 14.2 MB</p>
       <a href="https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.4.0/FlixHUB-Mobile-v1.4.0.apk">
         <img src="https://img.shields.io/badge/DOWNLOAD%20MOBILE%20APK-v1.4.0-30D158?style=for-the-badge&logo=android&logoColor=white" alt="Download Mobile APK" />
       </a>
-      <br /><br />
+      <br/><br/>
       <a href="https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.4.0">Release Notes</a> &bull; <a href="docs/INSTALL.md#1-android-phone--tablet-flixhub-mobile-v140">Mobile Install Guide</a>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  No root required &nbsp;&bull;&nbsp; Free in-app updates &nbsp;&bull;&nbsp; Works on Android 7.0+ (phones &amp; TVs)
+  <strong>3078+</strong> total APK downloads &nbsp;&bull;&nbsp; No root required &nbsp;&bull;&nbsp; Free in-app updates
 </p>
 <!-- RELEASE_END -->
 
@@ -284,18 +284,115 @@
 ## Latest Changelogs
 
 <!-- CHANGELOG_START -->
-### [`v1.7.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.7.0) — FlixHUB TV v1.7.0 (2026-12-28) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.0/app-release.apk)
+### [`v1.7.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/untagged-a13c068894986378daf2) — FlixHUB TV v1.7.0 Stable ()
 
-- **Streaming Engine v6.0:** Faster startup with disk-persisted server health, Media3 segment preloading, HTTP/3 transport, hot-standby failover, and silent token refresh.
-- **Dolby-Adaptive Audio Presets:** All 3 presets (`Full Dynamic Range`, `Reduce Loud Sounds`, `Reduce Noise (Voice)`) now live in **Settings → Audio** and adapt dynamically on Dolby Atmos / Digital+ / Digital streams.
-- **Hindi-First Audio:** Defaults to Hindi → Original → English out of the box with live Dolby/DSP codec badges.
-- **Security &amp; 16 KB Alignment:** Hardened WebViews, non-exported update receiver, and 16 KB aligned `libflixcore.so`.
+## FlixHUB TV v1.7.0 Stable
 
-### [`mobile-v1.4.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.4.0) — FlixHUB Mobile v1.4.0 (2026-12-28) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.4.0/FlixHUB-Mobile-v1.4.0.apk)
+The fastest, sharpest, and best-sounding **FlixHUB TV** release yet!
 
-- **Streaming Engine v6.0:** Disk-persisted host health, Media3 chunk preloading, HTTP/3 transport, and self-healing failover.
-- **Audio &amp; Upscale Settings:** All 3 Dolby-adaptive audio presets + Hindi-first language picker + full GPU Upscaler controls (`Auto`, `CAS`, `Anime Edge`, `Anime4K`, `Force 4K`) now live in **Settings**.
-- **Security &amp; 16 KB Alignment:** Hardened all WebViews, non-exported update receiver, and 16 KB aligned `libflixcore.so`.
+### What's New
+- **Engine v6.0:** Faster startup with disk-persisted server health, Media3 segment preloading, HTTP/3 transport, hot-standby failover, and silent link refresh.
+- **Dolby-Adaptive Audio Presets:** **Full Dynamic Range**, **Reduce Loud Sounds**, and **Reduce Noise (Voice)** are now in **Settings → Audio** (and in both player audio menus), adapting dynamically on Dolby Atmos / Digital+ / Digital streams.
+- **Hindi-First Audio:** Plays **Hindi → Original → English** out of the box with live codec badges.
+- **Full Catalog Parity:** 24+ Home mega sections, 20 Movies & 20 Series shelves, and Branded Franchise Timelines (Latest-First & Chronological).
+- **Hardened & Android 15/16 Ready:** 16 KB aligned native library, locked-down WebViews, and safer manifest defaults.
+
+### Easy Install
+Paste this link in **Downloader by AFTVnews** on your Android TV / Google TV / Fire TV:
+https://github.com/Arise-in/FlixHUB-Patch/releases/latest/download/app-release.apk
+
+[Full Install Guide](https://github.com/Arise-in/FlixHUB-Patch/blob/main/docs/INSTALL.md) • [Join Discord](https://discord.gg/2DNcKaxqY)
+
+### [`mobile-v1.4.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.4.0) — FlixHUB Mobile v1.4.0 Stable (2026-12-28) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.4.0/FlixHUB-Mobile-v1.4.0.apk)
+
+## FlixHUB Mobile v1.4.0 Stable
+
+The biggest **FlixHUB Mobile** upgrade yet — faster streaming, real audio DSP, GPU upscaling in Settings, and harder security!
+
+### What's New
+- **Engine v6.0:** Disk-persisted host health, Media3 chunk preloading, HTTP/3 transport, hot-standby failover, and silent link refresh.
+- **Audio & Upscale Settings:** All 3 Dolby-adaptive audio presets + Hindi-first language picker + full GPU Upscaler controls (**Auto**, **Off**, **Low CAS**, **Medium Anime Edge**, **High Anime4K**, **Force 4K Supersampling**) now live right in **Settings**.
+- **Dolby-Adaptive DSP:** Native Dolby passthrough when presets are off; dynamic PCM DSP / DynamicsProcessing FX when enabled — zero double-compression.
+- **Hardened & Android 15/16 Ready:** 16 KB aligned native library, locked-down WebViews, and safer manifest defaults.
+
+### Easy Install
+Tap **FlixHUB-Mobile-v1.4.0.apk** below, open it, allow **Install from this source**, and tap **Install**! Updating over an older build keeps all your lists, history, and downloads safe.
+
+[Full Install Guide](https://github.com/Arise-in/FlixHUB-Patch/blob/main/docs/INSTALL.md) • [Join Discord](https://discord.gg/2DNcKaxqY)
+
+<details>
+<summary><strong>View Previous Releases</strong></summary>
+
+### [`v1.6.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.6.0) — FlixHUB TV v1.6.0 Stable (2026-12-04) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.6.0/app-release.apk)
+
+## FlixHUB TV v1.6.0 Stable (Build 13)
+
+- Pure `FLIX HUB` splash animation with content-ready gating (never dismisses onto blank screens)
+- Reordered TV sidebar (`Search`, `Home`, `Live TV`, `Movies`, `Anime`, `Series`, `Library`, `Settings`) with 29 tvOS SVG icons
+- Live TV D-Pad HUD navigation, channel-number entry while playing, startup section persistence, and redesigned preview card
+- TMDB-mapped Anime metadata & `#1`/`#2` Trending Anime rank badges with Hindi/multi-audio server support
+- Mandatory frosted Haze glass pills across TV surfaces
+
+---
+
+### [`mobile-v1.3.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.3.0) — FlixHUB Mobile v1.3.0 Stable (2026-12-04) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.3.0/FlixHUB-Mobile-v1.3.0.apk)
+
+## FlixHUB Mobile v1.3.0 Stable (Build 8)
+
+- Pure `FLIX HUB` splash animation with content-ready gating until Home/Login is ready
+- Random Movie, Series & Anime trailer backdrop on Mobile Login with clean Apple TV-style Terms sheet
+- 60/120fps Mobile Detail scrolling by removing per-row Haze blur passes and `LazyColumn` re-capture
+- Pinned manual Live TV channel search bar, mandatory Haze glass pills, and TMDB-mapped Anime enrichment
+
+---
+
+### [`v1.5.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.5.1) — FlixHUB TV v1.5.1 Stable (2026-12-02) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.5.1/app-release.apk)
+
+- Stable Android TV & Google TV release v1.5.1 (Build 12)
+- Fixed Search screen D-Pad focus routing, eliminated 34 nested glass-on-glass blur passes in TvKeyboard, and unified Browse Categories into a single scrollable list
+- Fixed Home screen horizontal scrolling vertical shake by locking card metadata heights and adding a vertical BringIntoView deadzone
+- All 50 unit tests & R8 Release build verified
+
+---
+
+### [`v1.5.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.5.0) — FlixHUB TV v1.5.0 Stable (2026-11-30) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.5.0/FlixHUB-TV-v1.5.0.apk)
+
+## FlixHUB TV v1.5.0 is here!
+
+The latest stable build for Android TV and Google TV is ready to install.
+
+- Version 1.5.0 (Build 11)
+- APK: [FlixHUB-TV-v1.5.0.apk](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.5.0/FlixHUB-TV-v1.5.0.apk)
+
+Includes the signed manifest and signature for verified in-app OTA updates.
+
+---
+
+### [`mobile-v1.1.2`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.1.2) — FlixHUB Mobile v1.1.2 Stable (2026-11-30) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.1.2/FlixHUB-Mobile-v1.1.2.apk)
+
+## FlixHUB Mobile v1.1.2 is here!
+
+This update brings mobile-only, signed in-app OTA updates to FlixHUB Mobile.
+
+- Version 1.1.2 (Build 7)
+- Open **Settings → App Updates** to check for mobile releases
+- Downloads and signed manifests are verified before installation
+- APK: [FlixHUB-Mobile-v1.1.2.apk](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.1.2/FlixHUB-Mobile-v1.1.2.apk)
+
+**First install:** versions before 1.1.2 do not include an active mobile OTA screen. Install this APK once manually; future mobile updates can then be checked in Settings.
+
+---
+
+### [`mobile-v1.1.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.1.1) — FlixHUB Mobile v1.1.1 Stable (2026-11-30) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.1.1/FlixHUB-Mobile-v1.1.1.apk)
+
+## FlixHUB Mobile v1.1.1 is here!
+
+The latest stable build for Android phones and tablets is now available.
+
+- Version 1.1.1 (Build 6)
+- APK: [FlixHUB-Mobile-v1.1.1.apk](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.1.1/FlixHUB-Mobile-v1.1.1.apk)
+
+</details>
 
 **[View Full Changelog →](CHANGELOG.md)**
 <!-- CHANGELOG_END -->
