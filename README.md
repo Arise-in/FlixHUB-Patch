@@ -81,7 +81,7 @@
 </table>
 
 <p align="center">
-  <strong>3078+</strong> total APK downloads &nbsp;&bull;&nbsp; No root required &nbsp;&bull;&nbsp; Free in-app updates
+  <strong>3113+</strong> total APK downloads &nbsp;&bull;&nbsp; No root required &nbsp;&bull;&nbsp; Free in-app updates
 </p>
 <!-- RELEASE_END -->
 
