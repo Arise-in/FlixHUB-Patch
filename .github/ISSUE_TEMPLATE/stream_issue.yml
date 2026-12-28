@@ -1,0 +1,44 @@
+name: Stream / Audio Issue
+description: Report a missing title, buffering stream, subtitle issue, or audio track mismatch
+title: "[Stream]: "
+labels: ["playback", "triage"]
+body:
+  - type: dropdown
+    id: edition
+    attributes:
+      label: FlixHUB Edition
+      options:
+        - FlixHUB TV
+        - FlixHUB Mobile
+    validations:
+      required: true
+  - type: input
+    id: title_name
+    attributes:
+      label: Movie / Show / Anime Title (+ Season/Episode if applicable)
+      placeholder: e.g. Naruto Shippuden S1 E1
+    validations:
+      required: true
+  - type: input
+    id: server_alias
+    attributes:
+      label: Server Name Shown in Player
+      placeholder: e.g. Auto / Orbit / Volt / Zoko
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Issue Type
+      options:
+        - Won't play / stuck loading
+        - Buffering or stuttering
+        - Missing Hindi / preferred audio
+        - Dolby / Audio preset issue
+        - Subtitles missing or out of sync
+        - Download failed
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Extra Details
+      placeholder: Network type (Wi-Fi / 5G), audio preset used, or what happened when switching servers.

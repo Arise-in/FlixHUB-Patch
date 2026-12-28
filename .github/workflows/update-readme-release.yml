@@ -16,7 +16,7 @@ jobs:
         with:
           ref: main
 
-      - name: Update README & CHANGELOG.md with all releases
+      - name: Update README & CHANGELOG.md (user-friendly, zero checksum clutter)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -25,11 +25,28 @@ jobs:
 
           repo = os.environ["GITHUB_REPOSITORY"]
           req = urllib.request.Request(
-              f"https://api.github.com/repos/{repo}/releases",
+              f"https://api.github.com/repos/{repo}/releases?per_page=30",
               headers={"Authorization": f"Bearer {os.environ['GH_TOKEN']}", "Accept": "application/vnd.github+json"}
           )
           with urllib.request.urlopen(req) as resp:
               releases = json.loads(resp.read().decode())
+
+          def strip_sha(text):
+              lines = []
+              skip_checksum_section = False
+              for line in (text or "").splitlines():
+                  if re.match(r"^\s*#{1,4}\s*checksum", line, re.I):
+                      skip_checksum_section = True
+                      continue
+                  if skip_checksum_section and re.match(r"^\s*#{1,4}\s+", line):
+                      skip_checksum_section = False
+                  if skip_checksum_section:
+                      continue
+                  if re.search(r"sha-?256", line, re.I):
+                      continue
+                  lines.append(line)
+              cleaned = "\n".join(lines).strip()
+              return re.sub(r"\n{3,}", "\n\n", cleaned) or "Release notes available on the release page."
 
           total_downloads = sum(
               asset.get("download_count", 0)
@@ -41,26 +58,64 @@ jobs:
           tv_releases = [r for r in releases if not r.get("tag_name", "").startswith("mobile-")]
           mobile_releases = [r for r in releases if r.get("tag_name", "").startswith("mobile-")]
 
-          lines = ["<!-- RELEASE_START -->"]
-          if tv_releases:
-              tv = tv_releases[0]
-              tv_tag = tv.get("tag_name", "v1.4.0")
-              tv_url = tv.get("html_url", f"https://github.com/{repo}/releases/tag/{tv_tag}")
-              tv_apks = [a for a in tv.get("assets", []) if a.get("name", "").endswith(".apk")]
-              tv_apk_name = tv_apks[0]["name"] if tv_apks else "app-release.apk"
-              tv_dl = tv_apks[0]["browser_download_url"] if tv_apks else tv_url
-              lines.append(f"- **Latest TV Release:** [`{tv_tag}`]({tv_url}) • [Download `{tv_apk_name}`]({tv_dl})")
-          if mobile_releases:
-              mb = mobile_releases[0]
-              mb_tag = mb.get("tag_name", "mobile-v1.0.0")
-              mb_url = mb.get("html_url", f"https://github.com/{repo}/releases/tag/{mb_tag}")
-              mb_apks = [a for a in mb.get("assets", []) if a.get("name", "").endswith(".apk")]
-              mb_apk_name = mb_apks[0]["name"] if mb_apks else "flixhub-mobile-release.apk"
-              mb_dl = mb_apks[0]["browser_download_url"] if mb_apks else mb_url
-              lines.append(f"- **Latest Mobile Release:** [`{mb_tag}`]({mb_url}) • [Download `{mb_apk_name}`]({mb_dl})")
-          lines.append(f"- **Total Downloads:** **{total_downloads}**")
-          lines.append("<!-- RELEASE_END -->")
-          release_block = "\n".join(lines)
+          tv = tv_releases[0] if tv_releases else None
+          mb = mobile_releases[0] if mobile_releases else None
+
+          def first_apk(rel):
+              if not rel:
+                  return ("", "")
+              apks = [a for a in rel.get("assets", []) if a.get("name", "").endswith(".apk")]
+              if not apks:
+                  return ("Download APK", rel.get("html_url", ""))
+              return (apks[0]["name"], apks[0]["browser_download_url"])
+
+          tv_tag = tv.get("tag_name", "v1.7.0") if tv else "v1.7.0"
+          tv_url = tv.get("html_url", f"https://github.com/{repo}/releases/tag/{tv_tag}") if tv else f"https://github.com/{repo}/releases"
+          tv_apk, tv_dl = first_apk(tv)
+          tv_size = ""
+          if tv:
+              apks = [a for a in tv.get("assets", []) if a.get("name", "").endswith(".apk")]
+              if apks:
+                  tv_size = f"{apks[0]['size'] / (1024*1024):.1f} MB"
+
+          mb_tag = mb.get("tag_name", "mobile-v1.4.0") if mb else "mobile-v1.4.0"
+          mb_url = mb.get("html_url", f"https://github.com/{repo}/releases/tag/{mb_tag}") if mb else f"https://github.com/{repo}/releases"
+          mb_apk, mb_dl = first_apk(mb)
+          mb_size = ""
+          if mb:
+              apks = [a for a in mb.get("assets", []) if a.get("name", "").endswith(".apk")]
+              if apks:
+                  mb_size = f"{apks[0]['size'] / (1024*1024):.1f} MB"
+
+          release_block = f"""<!-- RELEASE_START -->
+          <table>
+            <tr>
+              <td align="center" width="50%">
+                <h3>FlixHUB TV &nbsp;<code>{tv_tag}</code></h3>
+                <p>Android TV &bull; Google TV &bull; Fire TV{f' &bull; {tv_size}' if tv_size else ''}</p>
+                <a href="{tv_dl}">
+                  <img src="https://img.shields.io/badge/DOWNLOAD%20TV%20APK-{tv_tag}-0A84FF?style=for-the-badge&logo=androidtv&logoColor=white" alt="Download TV APK" />
+                </a>
+                <br/><br/>
+                <a href="{tv_url}">Release Notes</a> &bull; <a href="docs/INSTALL.md#2-android-tv--google-tv-flixhub-tv-v170">TV Install Guide</a>
+              </td>
+              <td align="center" width="50%">
+                <h3>FlixHUB Mobile &nbsp;<code>{mb_tag.replace('mobile-', '')}</code></h3>
+                <p>Android Phones &bull; Tablets{f' &bull; {mb_size}' if mb_size else ''}</p>
+                <a href="{mb_dl}">
+                  <img src="https://img.shields.io/badge/DOWNLOAD%20MOBILE%20APK-{mb_tag.replace('mobile-', '')}-30D158?style=for-the-badge&logo=android&logoColor=white" alt="Download Mobile APK" />
+                </a>
+                <br/><br/>
+                <a href="{mb_url}">Release Notes</a> &bull; <a href="docs/INSTALL.md#1-android-phone--tablet-flixhub-mobile-v140">Mobile Install Guide</a>
+              </td>
+            </tr>
+          </table>
+
+          <p align="center">
+            <strong>{total_downloads}+</strong> total APK downloads &nbsp;&bull;&nbsp; No root required &nbsp;&bull;&nbsp; Free in-app updates
+          </p>
+          <!-- RELEASE_END -->"""
+          release_block = "\n".join(line[10:] if line.startswith("          ") else line for line in release_block.splitlines())
 
           changelog_entries = []
           for rel in releases:
@@ -68,9 +123,9 @@ jobs:
               r_name = rel.get("name") or r_tag
               r_url = rel.get("html_url", "")
               r_date = (rel.get("published_at") or "")[:10]
-              r_body = (rel.get("body") or "No release notes provided.").strip()
+              r_body = strip_sha(rel.get("body") or "")
               r_apks = [a for a in rel.get("assets", []) if a.get("name", "").endswith(".apk")]
-              r_dl = f" • [Download `{r_apks[0]['name']}`]({r_apks[0]['browser_download_url']})" if r_apks else ""
+              r_dl = f" &bull; [Download]({r_apks[0]['browser_download_url']})" if r_apks else ""
               changelog_entries.append(
                   f"### [`{r_tag}`]({r_url}) — {r_name} ({r_date}){r_dl}\n\n{r_body}"
               )
@@ -79,10 +134,20 @@ jobs:
           with open("CHANGELOG.md", "w", encoding="utf-8") as f:
               f.write(changelog_md)
 
+          latest_two = changelog_entries[:2]
+          older = changelog_entries[2:8]
+          older_block = ""
+          if older:
+              older_block = (
+                  "\n\n<details>\n<summary><strong>View Previous Releases</strong></summary>\n\n"
+                  + "\n\n---\n\n".join(older)
+                  + "\n\n</details>"
+              )
           readme_changelog_block = (
               "<!-- CHANGELOG_START -->\n"
-              + "\n\n".join(changelog_entries)
-              + "\n\n[Full Changelog](CHANGELOG.md)\n"
+              + "\n\n".join(latest_two)
+              + older_block
+              + "\n\n**[View Full Changelog →](CHANGELOG.md)**\n"
               + "<!-- CHANGELOG_END -->"
           )
 

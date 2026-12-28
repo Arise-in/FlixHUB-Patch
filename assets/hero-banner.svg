@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="100%" role="img" aria-label="FlixHUB — Cinema-Grade Streaming for Android TV, Google TV &amp; Mobile">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05060A"/>
+      <stop offset="50%" stop-color="#0B0F1A"/>
+      <stop offset="100%" stop-color="#05060A"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="18%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="82%" cy="62%" r="46%">
+      <stop offset="0%" stop-color="#5E5CE6" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCenter" cx="50%" cy="18%" r="40%">
+      <stop offset="0%" stop-color="#30D158" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#30D158" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pillSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1 0" dur="4.2s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#BF5AF2" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#30D158" stop-opacity="0.45"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="8" y="8" width="1264" height="324" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="8" y="8" width="1264" height="324" fill="url(#bg)"/>
+    <rect x="8" y="8" width="1264" height="324" fill="url(#glowLeft)"/>
+    <rect x="8" y="8" width="1264" height="324" fill="url(#glowRight)"/>
+    <rect x="8" y="8" width="1264" height="324" fill="url(#glowCenter)"/>
+
+    <!-- Subtle optical grid -->
+    <g stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1">
+      <path d="M80 8V332M200 8V332M320 8V332M440 8V332M560 8V332M680 8V332M800 8V332M920 8V332M1040 8V332M1160 8V332"/>
+      <path d="M8 84H1272M8 168H1272M8 252H1272"/>
+    </g>
+
+    <!-- Soft ambient light sweep -->
+    <rect x="8" y="8" width="1264" height="324" fill="url(#pillSweep)" opacity="0.28"/>
+
+    <!-- Top eyebrow pill -->
+    <rect x="462" y="42" width="356" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.08"/>
+    <circle cx="484" cy="58" r="4.5" fill="#30D158">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="646" y="63" text-anchor="middle" fill="#E5E7EB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="13" font-weight="600" letter-spacing="1.4">TV v1.7.0  •  MOBILE v1.4.0  •  ENGINE v6.0</text>
+
+    <!-- Main FLIX [HUB] Wordmark -->
+    <g transform="translate(640, 146)">
+      <text x="-112" y="26" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="88" font-weight="900" letter-spacing="-3">FLIX</text>
+      <rect x="4" y="-44" width="218" height="90" rx="18" fill="#FFFFFF"/>
+      <text x="113" y="26" text-anchor="middle" fill="#06070B" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="82" font-weight="900" letter-spacing="-2">HUB</text>
+    </g>
+
+    <!-- Tagline -->
+    <text x="640" y="232" text-anchor="middle" fill="#D1D5DB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="22" font-weight="500" letter-spacing="-0.2">
+      Cinema-grade streaming for Android TV, Google TV &amp; Android Mobile
+    </text>
+
+    <!-- Feature Chips Row -->
+    <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="13.5" font-weight="600" fill="#F3F4F6">
+      <rect x="205" y="262" width="154" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.09"/>
+      <text x="282" y="284" text-anchor="middle">4K HDR &amp; DV</text>
+
+      <rect x="373" y="262" width="176" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.09"/>
+      <text x="461" y="284" text-anchor="middle">Dolby-Adaptive DSP</text>
+
+      <rect x="563" y="262" width="154" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.09"/>
+      <text x="640" y="284" text-anchor="middle">Hindi-First Audio</text>
+
+      <rect x="731" y="262" width="166" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.09"/>
+      <text x="814" y="284" text-anchor="middle">GPU Anime4K Upscale</text>
+
+      <rect x="911" y="262" width="164" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.09"/>
+      <text x="993" y="284" text-anchor="middle">Offline Downloads</text>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="1264" height="324" rx="28" fill="none" stroke="url(#borderGlow)" stroke-width="1.5" opacity="0.65"/>
+</svg>

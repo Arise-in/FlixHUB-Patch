@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Join the FlixHUB Discord
+    url: https://discord.gg/2DNcKaxqY
+    about: Fastest help, release announcements, live feedback, and community chat.
+  - name: Easy Installation Guide
+    url: https://github.com/Arise-in/FlixHUB-Patch/blob/main/docs/INSTALL.md
+    about: 60-second step-by-step setup for Android TV, Google TV, and Android Phones.

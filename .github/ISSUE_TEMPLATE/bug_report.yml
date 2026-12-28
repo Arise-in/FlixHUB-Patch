@@ -1,0 +1,53 @@
+name: Bug Report
+description: Report a crash, visual glitch, or unexpected behavior in FlixHUB TV or Mobile
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **FlixHUB**! For faster help, you can also ask on [Discord](https://discord.gg/2DNcKaxqY).
+  - type: dropdown
+    id: edition
+    attributes:
+      label: FlixHUB Edition
+      options:
+        - FlixHUB TV (Android TV / Google TV)
+        - FlixHUB Mobile (Phone / Tablet)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App Version
+      placeholder: e.g. TV v1.7.0 or Mobile v1.4.0
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device & Android Version
+      placeholder: e.g. Chromecast with Google TV (Android 12) / Pixel 8 (Android 15)
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. Actual Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or Additional Notes
+      description: Drag and drop screenshots or short clips if available.
