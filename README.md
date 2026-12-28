@@ -1,6 +1,12 @@
 <div align="center">
 
 <a href="https://github.com/Arise-in/FlixHUB-Patch/releases">
+  <img src="assets/flixhub_logo.png" alt="FlixHUB Icon" width="128" />
+</a>
+
+<br />
+
+<a href="https://github.com/Arise-in/FlixHUB-Patch/releases">
   <img src="assets/hero-banner.svg" alt="FlixHUB — Cinema-Grade Streaming for Android TV, Google TV & Mobile" width="100%" />
 </a>
 
