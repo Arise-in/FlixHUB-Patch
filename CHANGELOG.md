@@ -2,6 +2,34 @@
 
 All releases for **FlixHUB TV** and **FlixHUB Mobile**.
 
+### [`v1.7.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/untagged-c3964b1fc42f7a21eaab) — FlixHUB TV v1.7.1 Hotfix ()
+
+## FlixHUB TV v1.7.1 Hotfix
+
+### What's Fixed
+- **Fixed TV playback failing on all media (No playable source / Stream link expired):** Play Services Cronet was bypassing SmartDns DoH, cross-domain redirect header sanitization, and HTTP/1.1 reset fallback, causing ERR_CONNECTION_RESET (-101). Playback now defaults to OkHttp + SmartDns DoH with automatic runtime fallback.
+- **Header-preserving fallback:** Fallback media source construction now keeps Referer, Origin, and User-Agent headers instead of stripping them.
+- **Regional audio languages in TV Settings:** Added **Tamil**, **Telugu**, and **Malayalam** to Settings -> Audio Language, synced defaultAudioLanguage, and unified ISO language mapping.
+- **More reliable stream probing & audio switching:** Prevents SinglePassProbe from rejecting valid HLS segment CDNs that return HTTP 416/405 on tiny byte-range checks, parses both LANGUAGE and NAME attributes on HLS audio tracks, and tightens TV StreamResolver call timeouts (3.5s / 2.2s).
+
+In-app OTA update is signed with Ed25519 and upgrades seamlessly over v1.7.0 and earlier.
+
+---
+
+### [`mobile-v1.4.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.4.1) — FlixHUB Mobile v1.4.1 Hotfix (2026-12-29) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.4.1/FlixHUB-Mobile-v1.4.1.apk)
+
+## FlixHUB Mobile v1.4.1 Hotfix
+
+### What's Fixed
+- **Reduced occasional buffering:** Switched primary media transport to OkHttp + SmartDns DoH (eliminating Cronet connection-reset stalls), tuned LoadControl buffers (25s/35s min, 60s/105s max, 4.5s rebuffer resume), and added fast retry backoff (up to 3 retries capped at 1.2s) with instant failover on HTTP 403/404/410/451.
+- **More accurate regional audio selection (Tamil, Telugu, Malayalam):** Stops treating generic multi/dual tags or server aliases as confirmed languages, reads both LANGUAGE and NAME attributes on HLS audio tracks, verifies target audio with SinglePassProbe before switching servers, and surfaces a clear notice if a loaded server lacks the requested track.
+- **Regional language Settings:** Added **Malayalam** alongside Tamil and Telugu in Settings -> Preferred Audio Language, and unified language-to-ISO mapping across Mobile and TV.
+- **Header-preserving fallback:** Preserves Referer, Origin, and User-Agent headers if custom MediaSource creation falls back.
+
+In-app OTA update is signed with Ed25519 and upgrades seamlessly over v1.4.0 and earlier.
+
+---
+
 ### [`v1.7.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.7.0) — FlixHUB TV v1.7.0 Stable (2026-12-28) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.0/app-release.apk)
 
 ## FlixHUB TV v1.7.0 Stable
