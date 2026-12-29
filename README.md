@@ -61,12 +61,12 @@
   <tr>
     <td align="center" width="50%">
       <h3>FlixHUB TV &nbsp;<code>v1.7.1</code></h3>
-      <p>Android TV &bull; Google TV &bull; Fire TV</p>
-      <a href="https://github.com/Arise-in/FlixHUB-Patch/releases/tag/untagged-c3964b1fc42f7a21eaab">
+      <p>Android TV &bull; Google TV &bull; Fire TV &bull; 14.2 MB</p>
+      <a href="https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.1/app-release.apk">
         <img src="https://img.shields.io/badge/DOWNLOAD%20TV%20APK-v1.7.1-0A84FF?style=for-the-badge&logo=androidtv&logoColor=white" alt="Download TV APK" />
       </a>
       <br/><br/>
-      <a href="https://github.com/Arise-in/FlixHUB-Patch/releases/tag/untagged-c3964b1fc42f7a21eaab">Release Notes</a> &bull; <a href="docs/INSTALL.md#2-android-tv--google-tv-flixhub-tv-v170">TV Install Guide</a>
+      <a href="https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.7.1">Release Notes</a> &bull; <a href="docs/INSTALL.md#2-android-tv--google-tv-flixhub-tv-v170">TV Install Guide</a>
     </td>
     <td align="center" width="50%">
       <h3>FlixHUB Mobile &nbsp;<code>v1.4.1</code></h3>
@@ -284,7 +284,7 @@
 ## Latest Changelogs
 
 <!-- CHANGELOG_START -->
-### [`v1.7.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/untagged-c3964b1fc42f7a21eaab) — FlixHUB TV v1.7.1 Hotfix ()
+### [`v1.7.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.7.1) — FlixHUB TV v1.7.1 Hotfix (2026-12-29) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.1/app-release.apk)
 
 ## FlixHUB TV v1.7.1 Hotfix
 

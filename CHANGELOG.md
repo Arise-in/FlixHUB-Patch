@@ -2,7 +2,7 @@
 
 All releases for **FlixHUB TV** and **FlixHUB Mobile**.
 
-### [`v1.7.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/untagged-c3964b1fc42f7a21eaab) — FlixHUB TV v1.7.1 Hotfix ()
+### [`v1.7.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.7.1) — FlixHUB TV v1.7.1 Hotfix (2026-12-29) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.1/app-release.apk)
 
 ## FlixHUB TV v1.7.1 Hotfix
 
