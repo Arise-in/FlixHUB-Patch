@@ -1,21 +1,21 @@
 {
     "repo":  "Arise-in/FlixHUB-Patch",
-    "versionCode":  14,
-    "versionName":  "1.7.0",
-    "patchTag":  "v1.7.0",
-    "title":  "FlixHUB TV v1.7.0 Stable",
+    "versionCode":  15,
+    "versionName":  "1.7.1",
+    "patchTag":  "v1.7.1",
+    "title":  "FlixHUB TV v1.7.1 Hotfix",
     "releaseNotes":  [
-                         "Engine v6.0 with persistent server health, Media3 chunk preloading, HTTP/3 transport \u0026 silent token refresh",
-                         "All 3 Dolby-adaptive audio presets now in Settings -\u003e Audio (Full Dynamic Range, Reduce Loud Sounds, Reduce Noise)",
-                         "Hindi-first audio default (Hindi -\u003e Original -\u003e English) with live Dolby Atmos / Digital+ badges",
-                         "24+ Home sections, 20 Movies \u0026 20 Series shelves, plus Branded Franchise Timelines",
-                         "16 KB ELF page-size alignment, hardened WebViews \u0026 non-exported update receiver"
+                         "Fixed TV playback failing with \u0027No playable source\u0027 / \u0027Stream link expired\u0027 by switching primary playback transport to OkHttp + SmartDns DoH with automatic Cronet fallback",
+                         "Preserved HTTP Referer/Origin/User-Agent headers on fallback media source creation instead of dropping headers",
+                         "Added Tamil, Telugu, and Malayalam to TV Settings -\u003e Audio Language and synced defaultAudioLanguage across playback resolution",
+                         "Prevented SinglePassProbe from rejecting valid HLS segment CDNs that return HTTP 416/405 on tiny byte-range checks",
+                         "Improved HLS audio language detection using both LANGUAGE and NAME tags and tightened stream resolver timeouts on TV"
                      ],
-    "downloadUrl":  "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.0/app-release.apk",
-    "apkUrl":  "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.0/app-release.apk",
-    "apkSha256":  "591e06a3e151ff4515df208b194e9bccd6f268707099da9af5f99608e03eddbd",
-    "sha256":  "591e06a3e151ff4515df208b194e9bccd6f268707099da9af5f99608e03eddbd",
+    "downloadUrl":  "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.1/app-release.apk",
+    "apkUrl":  "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.1/app-release.apk",
+    "apkSha256":  "60dc44e3945e1d7089d4014a42350279159ff6709b8c29d00149b984a11b2d77",
+    "sha256":  "60dc44e3945e1d7089d4014a42350279159ff6709b8c29d00149b984a11b2d77",
     "isMandatory":  false,
     "minSupportedVersionCode":  1,
-    "publishedAt":  "2026-12-28T07:39:45Z"
+    "publishedAt":  "2026-12-29T05:48:39Z"
 }
