@@ -60,13 +60,13 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <h3>FlixHUB TV &nbsp;<code>v1.7.1</code></h3>
+      <h3>FlixHUB TV &nbsp;<code>v1.7.2</code></h3>
       <p>Android TV &bull; Google TV &bull; Fire TV &bull; 14.2 MB</p>
-      <a href="https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.1/app-release.apk">
-        <img src="https://img.shields.io/badge/DOWNLOAD%20TV%20APK-v1.7.1-0A84FF?style=for-the-badge&logo=androidtv&logoColor=white" alt="Download TV APK" />
+      <a href="https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.2/app-release.apk">
+        <img src="https://img.shields.io/badge/DOWNLOAD%20TV%20APK-v1.7.2-0A84FF?style=for-the-badge&logo=androidtv&logoColor=white" alt="Download TV APK" />
       </a>
       <br/><br/>
-      <a href="https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.7.1">Release Notes</a> &bull; <a href="docs/INSTALL.md#2-android-tv--google-tv-flixhub-tv-v170">TV Install Guide</a>
+      <a href="https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.7.2">Release Notes</a> &bull; <a href="docs/INSTALL.md#2-android-tv--google-tv-flixhub-tv-v170">TV Install Guide</a>
     </td>
     <td align="center" width="50%">
       <h3>FlixHUB Mobile &nbsp;<code>v1.4.1</code></h3>
@@ -81,7 +81,7 @@
 </table>
 
 <p align="center">
-  <strong>3167+</strong> total APK downloads &nbsp;&bull;&nbsp; No root required &nbsp;&bull;&nbsp; Free in-app updates
+  <strong>3251+</strong> total APK downloads &nbsp;&bull;&nbsp; No root required &nbsp;&bull;&nbsp; Free in-app updates
 </p>
 <!-- RELEASE_END -->
 
@@ -284,6 +284,23 @@
 ## Latest Changelogs
 
 <!-- CHANGELOG_START -->
+### [`v1.7.2`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.7.2) — FlixHUB TV v1.7.2 Hotfix (2026-12-30) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.2/app-release.apk)
+
+## FlixHUB TV v1.7.2 Hotfix
+
+Fixes Android TV playback failing with **"No playable source available right now."** / **"Stream link expired or unavailable."** while Mobile and Web worked normally.
+
+### What's Fixed
+- **Media3 Subtitle Crash Fixed:** Enabled legacy subtitle decoding in Android TV's `TextRenderer` and made HLS subtitle extraction explicit so external `.vtt`/`.srt` subtitle tracks no longer crash every server at playback start.
+- **TrackSelector Preservation:** Passed our configured `TrackSelector.Factory` into `DefaultPreloadManager.Builder` and rebound `trackSelector` to the active player instance so preferred audio language chains, subtitle toggles, SD limits, and manual quality/track overrides actually take effect.
+- **No Stale History URLs:** TV Home, Detail, and Franchise screens now stop passing stale watch-history URLs directly to ExoPlayer, with automatic fallback to full multi-server resolution if an initial URL fails.
+- **Crash-Safe URL Probing:** Guarded `SinglePassProbe` with `toHttpUrlOrNull()` and header sanitization so malformed filename strings from upstream providers are rejected cleanly instead of crashing the app.
+- **DNS Resilience:** Synced Android TV `providers.json` fallback DNS map with Mobile.
+
+### Install
+- **Existing users:** Open **Settings -> About FlixHub -> Check for Updates** to install automatically over the air.
+- **Fresh install:** Download `app-release.apk` below and sideload it on your Android TV / Google TV device.
+
 ### [`v1.7.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.7.1) — FlixHUB TV v1.7.1 Hotfix (2026-12-29) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.1/app-release.apk)
 
 ## FlixHUB TV v1.7.1 Hotfix
@@ -295,6 +312,9 @@
 - **More reliable stream probing & audio switching:** Prevents SinglePassProbe from rejecting valid HLS segment CDNs that return HTTP 416/405 on tiny byte-range checks, parses both LANGUAGE and NAME attributes on HLS audio tracks, and tightens TV StreamResolver call timeouts (3.5s / 2.2s).
 
 In-app OTA update is signed with Ed25519 and upgrades seamlessly over v1.7.0 and earlier.
+
+<details>
+<summary><strong>View Previous Releases</strong></summary>
 
 ### [`mobile-v1.4.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.4.1) — FlixHUB Mobile v1.4.1 Hotfix (2026-12-29) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.4.1/FlixHUB-Mobile-v1.4.1.apk)
 
@@ -308,8 +328,7 @@ In-app OTA update is signed with Ed25519 and upgrades seamlessly over v1.7.0 and
 
 In-app OTA update is signed with Ed25519 and upgrades seamlessly over v1.4.0 and earlier.
 
-<details>
-<summary><strong>View Previous Releases</strong></summary>
+---
 
 ### [`v1.7.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.7.0) — FlixHUB TV v1.7.0 Stable (2026-12-28) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.0/app-release.apk)
 
@@ -380,19 +399,6 @@ Tap **FlixHUB-Mobile-v1.4.0.apk** below, open it, allow **Install from this sour
 - Fixed Search screen D-Pad focus routing, eliminated 34 nested glass-on-glass blur passes in TvKeyboard, and unified Browse Categories into a single scrollable list
 - Fixed Home screen horizontal scrolling vertical shake by locking card metadata heights and adding a vertical BringIntoView deadzone
 - All 50 unit tests & R8 Release build verified
-
----
-
-### [`v1.5.0`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.5.0) — FlixHUB TV v1.5.0 Stable (2026-11-30) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.5.0/FlixHUB-TV-v1.5.0.apk)
-
-## FlixHUB TV v1.5.0 is here!
-
-The latest stable build for Android TV and Google TV is ready to install.
-
-- Version 1.5.0 (Build 11)
-- APK: [FlixHUB-TV-v1.5.0.apk](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.5.0/FlixHUB-TV-v1.5.0.apk)
-
-Includes the signed manifest and signature for verified in-app OTA updates.
 
 </details>
 
