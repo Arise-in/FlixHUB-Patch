@@ -1,21 +1,21 @@
 {
     "repo":  "Arise-in/FlixHUB-Patch",
-    "versionCode":  15,
-    "versionName":  "1.7.1",
-    "patchTag":  "v1.7.1",
-    "title":  "FlixHUB TV v1.7.1 Hotfix",
+    "versionCode":  16,
+    "versionName":  "1.7.2",
+    "patchTag":  "v1.7.2",
+    "title":  "FlixHUB TV v1.7.2 Hotfix",
     "releaseNotes":  [
-                         "Fixed TV playback failing with \u0027No playable source\u0027 / \u0027Stream link expired\u0027 by switching primary playback transport to OkHttp + SmartDns DoH with automatic Cronet fallback",
-                         "Preserved HTTP Referer/Origin/User-Agent headers on fallback media source creation instead of dropping headers",
-                         "Added Tamil, Telugu, and Malayalam to TV Settings -\u003e Audio Language and synced defaultAudioLanguage across playback resolution",
-                         "Prevented SinglePassProbe from rejecting valid HLS segment CDNs that return HTTP 416/405 on tiny byte-range checks",
-                         "Improved HLS audio language detection using both LANGUAGE and NAME tags and tightened stream resolver timeouts on TV"
+                         "Fixed TV playback failing with \u0027No playable source available right now.\u0027 caused by Media3 1.10.2 TextRenderer crashing on external WebVTT/SRT subtitle tracks across every server",
+                         "Fixed DefaultPreloadManager.Builder overwriting FlixHub\u0027s configured DefaultTrackSelector so preferred audio chains, subtitle toggles, SD limits, and manual quality/track overrides now actually apply",
+                         "Stopped TV Home, Detail, and Franchise screens from passing stale watch-history URLs into ExoPlayer and added automatic full-pool fallback if an initial URL fails",
+                         "Fixed a crash in SinglePassProbe when a provider returns a malformed non-URL filename string instead of an HTTP/HTTPS stream URL",
+                         "Synced TV providers.json fallback DNS map with Mobile for stronger TMDB and resolver reachability"
                      ],
-    "downloadUrl":  "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.1/app-release.apk",
-    "apkUrl":  "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.1/app-release.apk",
-    "apkSha256":  "60dc44e3945e1d7089d4014a42350279159ff6709b8c29d00149b984a11b2d77",
-    "sha256":  "60dc44e3945e1d7089d4014a42350279159ff6709b8c29d00149b984a11b2d77",
+    "downloadUrl":  "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.2/app-release.apk",
+    "apkUrl":  "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.2/app-release.apk",
+    "apkSha256":  "57f31fa76d768ff1b47d3cc907daf682d2891a63f90e131b7017841d39cac1e9",
+    "sha256":  "57f31fa76d768ff1b47d3cc907daf682d2891a63f90e131b7017841d39cac1e9",
     "isMandatory":  false,
     "minSupportedVersionCode":  1,
-    "publishedAt":  "2026-12-29T05:48:39Z"
+    "publishedAt":  "2026-12-30T15:02:21Z"
 }
