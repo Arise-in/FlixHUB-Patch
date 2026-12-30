@@ -1,21 +1,21 @@
 {
     "repo":  "Arise-in/FlixHUB-Patch",
-    "versionCode":  16,
-    "versionName":  "1.7.2",
-    "patchTag":  "v1.7.2",
-    "title":  "FlixHUB TV v1.7.2 Hotfix",
+    "versionCode":  17,
+    "versionName":  "1.7.3",
+    "patchTag":  "v1.7.3",
+    "title":  "FlixHUB TV v1.7.3 Patch",
     "releaseNotes":  [
-                         "Fixed TV playback failing with \u0027No playable source available right now.\u0027 caused by Media3 1.10.2 TextRenderer crashing on external WebVTT/SRT subtitle tracks across every server",
-                         "Fixed DefaultPreloadManager.Builder overwriting FlixHub\u0027s configured DefaultTrackSelector so preferred audio chains, subtitle toggles, SD limits, and manual quality/track overrides now actually apply",
-                         "Stopped TV Home, Detail, and Franchise screens from passing stale watch-history URLs into ExoPlayer and added automatic full-pool fallback if an initial URL fails",
-                         "Fixed a crash in SinglePassProbe when a provider returns a malformed non-URL filename string instead of an HTTP/HTTPS stream URL",
-                         "Synced TV providers.json fallback DNS map with Mobile for stronger TMDB and resolver reachability"
+                         "Added true real-time Haze 2.1 Gaussian frosted glass blur behind Android TV player HUD controls, scrubber, and floating popovers (QUALITY, SERVERS, SETTINGS, AUDIO, SUBTITLES, Speed)",
+                         "Enabled live SDR TextureView video blur capture while automatically switching to native SurfaceView for HDR10, HLG, and Dolby Vision hardware planes",
+                         "Fixed late and transparent frame-0 frosted container rendering by wrapping all four floating player popups directly inside AppleInnerFrostedBox instead of lagging sibling layers",
+                         "Tuned AppleInnerFrostedBox blur radius (28dp), color vibrancy (1.65x), and fallback scrim opacity (0.88) for crisp contrast on both modern Android 12+ TVs and older TVs",
+                         "Hid the top-right FlixHub watermark while player settings popovers are open for a cleaner translucent surface"
                      ],
-    "downloadUrl":  "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.2/app-release.apk",
-    "apkUrl":  "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.2/app-release.apk",
-    "apkSha256":  "57f31fa76d768ff1b47d3cc907daf682d2891a63f90e131b7017841d39cac1e9",
-    "sha256":  "57f31fa76d768ff1b47d3cc907daf682d2891a63f90e131b7017841d39cac1e9",
+    "downloadUrl":  "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.3/app-release.apk",
+    "apkUrl":  "https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.3/app-release.apk",
+    "apkSha256":  "28ee683ff52a236afe0eb414dbbc943379de821f7b20c16481ac8b0481cb3656",
+    "sha256":  "28ee683ff52a236afe0eb414dbbc943379de821f7b20c16481ac8b0481cb3656",
     "isMandatory":  false,
     "minSupportedVersionCode":  1,
-    "publishedAt":  "2026-12-30T15:02:21Z"
+    "publishedAt":  "2026-12-30T15:58:38Z"
 }
