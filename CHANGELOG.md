@@ -2,6 +2,25 @@
 
 All releases for **FlixHUB TV** and **FlixHUB Mobile**.
 
+### [`v1.7.3`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.7.3) — FlixHUB TV v1.7.3 Patch (2026-12-30) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.3/app-release.apk)
+
+## FlixHUB TV v1.7.3 Patch
+
+Brings true real-time **frosted glass UI** to the Android TV video player HUD and fixes late/transparent popover rendering.
+
+### What's New & Fixed
+- **Live Frosted Glass Blur:** Added real-time Haze 2.1 Gaussian frosted glass blur behind all Android TV player controls, the scrubber, and every floating popover (`QUALITY`, `SERVERS`, `SETTINGS`, `AUDIO`, `SUBTITLES`, Speed).
+- **Automatic SDR / HDR Surface Switching:** Streams SDR video on `TextureView` so live frames diffuse smoothly through frosted glass, while automatically switching to native `SurfaceView` for HDR10, HLG, and Dolby Vision hardware planes.
+- **Zero Frame-0 Popover Lag:** Wrapped all four floating player popups directly inside `AppleInnerFrostedBox` (eliminating lagging sibling layouts), aligned tab/divider spacing, and tightened focus scaling.
+- **Refined Blur & Fallback Legibility:** Tuned Gaussian blur radius (`28dp`), color saturation (`1.65x`), and API ≤ 30 / HDR scrim fallback (`88%` opacity) for consistent readability across TV devices.
+- **Cleaner Popover Background:** Automatically hides the top-right FlixHub watermark while a player menu popover is open.
+
+### Install
+- **Existing users:** Open **Settings -> About FlixHub -> Check for Updates** to install automatically over the air.
+- **Fresh install:** Download `app-release.apk` below and sideload it on your Android TV / Google TV device.
+
+---
+
 ### [`v1.7.2`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.7.2) — FlixHUB TV v1.7.2 Hotfix (2026-12-30) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.2/app-release.apk)
 
 ## FlixHUB TV v1.7.2 Hotfix

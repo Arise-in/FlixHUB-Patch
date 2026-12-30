@@ -60,13 +60,13 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <h3>FlixHUB TV &nbsp;<code>v1.7.2</code></h3>
+      <h3>FlixHUB TV &nbsp;<code>v1.7.3</code></h3>
       <p>Android TV &bull; Google TV &bull; Fire TV &bull; 14.2 MB</p>
-      <a href="https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.2/app-release.apk">
-        <img src="https://img.shields.io/badge/DOWNLOAD%20TV%20APK-v1.7.2-0A84FF?style=for-the-badge&logo=androidtv&logoColor=white" alt="Download TV APK" />
+      <a href="https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.3/app-release.apk">
+        <img src="https://img.shields.io/badge/DOWNLOAD%20TV%20APK-v1.7.3-0A84FF?style=for-the-badge&logo=androidtv&logoColor=white" alt="Download TV APK" />
       </a>
       <br/><br/>
-      <a href="https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.7.2">Release Notes</a> &bull; <a href="docs/INSTALL.md#2-android-tv--google-tv-flixhub-tv-v170">TV Install Guide</a>
+      <a href="https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.7.3">Release Notes</a> &bull; <a href="docs/INSTALL.md#2-android-tv--google-tv-flixhub-tv-v170">TV Install Guide</a>
     </td>
     <td align="center" width="50%">
       <h3>FlixHUB Mobile &nbsp;<code>v1.4.1</code></h3>
@@ -81,7 +81,7 @@
 </table>
 
 <p align="center">
-  <strong>3251+</strong> total APK downloads &nbsp;&bull;&nbsp; No root required &nbsp;&bull;&nbsp; Free in-app updates
+  <strong>3257+</strong> total APK downloads &nbsp;&bull;&nbsp; No root required &nbsp;&bull;&nbsp; Free in-app updates
 </p>
 <!-- RELEASE_END -->
 
@@ -284,6 +284,23 @@
 ## Latest Changelogs
 
 <!-- CHANGELOG_START -->
+### [`v1.7.3`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.7.3) — FlixHUB TV v1.7.3 Patch (2026-12-30) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.3/app-release.apk)
+
+## FlixHUB TV v1.7.3 Patch
+
+Brings true real-time **frosted glass UI** to the Android TV video player HUD and fixes late/transparent popover rendering.
+
+### What's New & Fixed
+- **Live Frosted Glass Blur:** Added real-time Haze 2.1 Gaussian frosted glass blur behind all Android TV player controls, the scrubber, and every floating popover (`QUALITY`, `SERVERS`, `SETTINGS`, `AUDIO`, `SUBTITLES`, Speed).
+- **Automatic SDR / HDR Surface Switching:** Streams SDR video on `TextureView` so live frames diffuse smoothly through frosted glass, while automatically switching to native `SurfaceView` for HDR10, HLG, and Dolby Vision hardware planes.
+- **Zero Frame-0 Popover Lag:** Wrapped all four floating player popups directly inside `AppleInnerFrostedBox` (eliminating lagging sibling layouts), aligned tab/divider spacing, and tightened focus scaling.
+- **Refined Blur & Fallback Legibility:** Tuned Gaussian blur radius (`28dp`), color saturation (`1.65x`), and API ≤ 30 / HDR scrim fallback (`88%` opacity) for consistent readability across TV devices.
+- **Cleaner Popover Background:** Automatically hides the top-right FlixHub watermark while a player menu popover is open.
+
+### Install
+- **Existing users:** Open **Settings -> About FlixHub -> Check for Updates** to install automatically over the air.
+- **Fresh install:** Download `app-release.apk` below and sideload it on your Android TV / Google TV device.
+
 ### [`v1.7.2`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.7.2) — FlixHUB TV v1.7.2 Hotfix (2026-12-30) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.2/app-release.apk)
 
 ## FlixHUB TV v1.7.2 Hotfix
@@ -301,6 +318,9 @@ Fixes Android TV playback failing with **"No playable source available right now
 - **Existing users:** Open **Settings -> About FlixHub -> Check for Updates** to install automatically over the air.
 - **Fresh install:** Download `app-release.apk` below and sideload it on your Android TV / Google TV device.
 
+<details>
+<summary><strong>View Previous Releases</strong></summary>
+
 ### [`v1.7.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.7.1) — FlixHUB TV v1.7.1 Hotfix (2026-12-29) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.7.1/app-release.apk)
 
 ## FlixHUB TV v1.7.1 Hotfix
@@ -313,8 +333,7 @@ Fixes Android TV playback failing with **"No playable source available right now
 
 In-app OTA update is signed with Ed25519 and upgrades seamlessly over v1.7.0 and earlier.
 
-<details>
-<summary><strong>View Previous Releases</strong></summary>
+---
 
 ### [`mobile-v1.4.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/mobile-v1.4.1) — FlixHUB Mobile v1.4.1 Hotfix (2026-12-29) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/mobile-v1.4.1/FlixHUB-Mobile-v1.4.1.apk)
 
@@ -390,15 +409,6 @@ Tap **FlixHUB-Mobile-v1.4.0.apk** below, open it, allow **Install from this sour
 - Random Movie, Series & Anime trailer backdrop on Mobile Login with clean Apple TV-style Terms sheet
 - 60/120fps Mobile Detail scrolling by removing per-row Haze blur passes and `LazyColumn` re-capture
 - Pinned manual Live TV channel search bar, mandatory Haze glass pills, and TMDB-mapped Anime enrichment
-
----
-
-### [`v1.5.1`](https://github.com/Arise-in/FlixHUB-Patch/releases/tag/v1.5.1) — FlixHUB TV v1.5.1 Stable (2026-12-02) &bull; [Download](https://github.com/Arise-in/FlixHUB-Patch/releases/download/v1.5.1/app-release.apk)
-
-- Stable Android TV & Google TV release v1.5.1 (Build 12)
-- Fixed Search screen D-Pad focus routing, eliminated 34 nested glass-on-glass blur passes in TvKeyboard, and unified Browse Categories into a single scrollable list
-- Fixed Home screen horizontal scrolling vertical shake by locking card metadata heights and adding a vertical BringIntoView deadzone
-- All 50 unit tests & R8 Release build verified
 
 </details>
 
